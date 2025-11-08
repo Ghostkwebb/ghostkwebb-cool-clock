@@ -6,7 +6,7 @@ A stylish, centered clock and date widget for Übersicht, featuring a custom, fu
 
 |               Only Plugin               |     Fullscreen With Live wallpaper     |
 | :-------------------------------------: | :------------------------------------: |
-| ![](/path/to/your/screenshot_light.png) | ![](/path/to/your/screenshot_dark.png) |
+| ![](https://github.com/user-attachments/assets/b9807ccc-0ad1-47df-96c1-b798f959619e) | ![](https://github.com/user-attachments/assets/7ea4444f-041a-4f7b-860d-82150783b249) |
 
 ---
 
