@@ -17,7 +17,7 @@ export const className =`
   
   color: #f7f3e8;
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  text-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.9), 0 2px 5px rgba(0,0,0,0.8);
   
   .day {
     font-family: 'Anurati', sans-serif;
